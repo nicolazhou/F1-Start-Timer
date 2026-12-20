@@ -37,7 +37,7 @@ jobs:
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - name: Upload static site
         if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v5.0.0 # Node 24; pinned to released version
+        uses: actions/upload-pages-artifact@v5.0.1 # Node 24; pinned to released version
         with:
           path: dist
           include-hidden-files: true
